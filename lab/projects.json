@@ -320,7 +320,7 @@
       "category": "Web 3D · afiliación",
       "status": "en desarrollo",
       "hook": "Los trenes de Navidad de los escaparates que mirabas de niño.",
-      "description": "Un niño pasea de la mano de su madre por una calle nevada y se queda embobado con los trenes de juguete de los escaparates. Cada tarde de diciembre se enciende uno nuevo, con su maqueta, su tren y un momento corto sin palabras. Se puede entrar en el escaparate, seguir al tren, conducirlo con su palanca, tocar lo que hay dentro o dejarlo de fondo con villancicos.",
+      "description": "Un niño pasea de la mano de su madre por una calle nevada y se queda embobado con los trenes de juguete de los escaparates. Cada tarde de diciembre se enciende uno nuevo, con su maqueta, su tren y un momento corto sin palabras. Se puede entrar en el escaparate, seguir al tren, conducirlo y armarlo a tu gusto, encender las luces de las casitas o dejarlo de fondo con villancicos.",
       "stack": [
         "three.js",
         "WebGL",
@@ -382,7 +382,7 @@
           "alt": "En el móvil, el tren azul echa humo de noche dentro de la maqueta, bajo una aurora"
         }
       ],
-      "lastSyncedCommit": "7ad8a466828f084510504fe585f6394c02f95805",
+      "lastSyncedCommit": "9eb03031f6961baef484984a3e326b7a3730ae7b",
       "url": "https://tren-navidad.vercel.app/",
       "urlLabel": "tren-navidad.vercel.app"
     }
