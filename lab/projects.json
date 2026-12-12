@@ -444,7 +444,8 @@
     "jonmunoa/crypto-dashboard",
     "jonmunoa/commit_rules_levels",
     "jonmunoa/large_files",
-    "jonmunoa/Dashboard-finanzas-2.0"
+    "jonmunoa/Dashboard-finanzas-2.0",
+    "jonmunoa/ViceMaps"
   ],
   "ignoredFolders": [
     "polymarket-sports-bot",
