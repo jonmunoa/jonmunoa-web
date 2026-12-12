@@ -454,7 +454,7 @@
       "category": "App web (PWA)",
       "status": "en desarrollo",
       "hook": "La lista de la compra, en el orden en que recorres el súper.",
-      "description": "Ordena la lista según el recorrido de mi supermercado y me guía parada a parada: por dónde girar, qué coger en cada zona y qué se me ha olvidado antes de pasar por caja. Funciona sin cobertura dentro de la tienda.",
+      "description": "Ordena la lista según el recorrido de mi supermercado y me guía parada a parada, con un color por zona: por dónde girar, qué coger en cada una y qué se me ha olvidado antes de pasar por caja. Se puede usar como invitado o con cuenta, y tiene una demo para verla funcionar.",
       "stack": [
         "Next.js",
         "TypeScript",
@@ -464,6 +464,11 @@
       "started": "2026-12",
       "updated": "2026-12-12",
       "captures": [
+        {
+          "file": "entrada",
+          "src": "C:/Users/JonMunoaGutierrez/source/repos/ruta-super/docs/capturas/0-entrada.png",
+          "device": "mobile"
+        },
         {
           "file": "lista",
           "src": "C:/Users/JonMunoaGutierrez/source/repos/ruta-super/docs/capturas/1-lista.png",
@@ -482,9 +487,14 @@
       ],
       "screenshots": [
         {
+          "file": "entrada",
+          "device": "mobile",
+          "alt": "Pantalla de entrada con pegatinas de colores por zona, acceso con cuenta o como invitado y enlace a la demo"
+        },
+        {
           "file": "lista",
           "device": "mobile",
-          "alt": "Lista de la compra agrupada por zonas del súper con el total estimado"
+          "alt": "Lista de la compra en tarjetas de colores, una por zona del súper, con el total estimado"
         },
         {
           "file": "compra",
@@ -497,7 +507,7 @@
           "alt": "Pantalla previa a la caja con lo que falta por coger y el resumen"
         }
       ],
-      "lastSyncedCommit": "c2d32f3d85df6cb2cd67fdf5f858df7092cf3aae"
+      "lastSyncedCommit": "33833f554a5e9463ab674b1ea1c4e4b9f9cbe8bd"
     }
   ],
   "ignored": [
