@@ -393,7 +393,7 @@
       "category": "Juego web",
       "status": "en desarrollo",
       "hook": "Vive sin final en una ciudad de verdad.",
-      "description": "Un simulador de vida sobre el mapa real. Te haces tu personaje y eliges una calle de verdad, donde ya tienes un piso con hipoteca y unos ahorros pero ningún trabajo: lo primero es buscarlo en un sitio del barrio. Luego vives ahí: trabajas, sacas extras repartiendo o dando clases, pagas la casa y cuidas de tus necesidades. Conoces gente en bares y planes, haces amistades, tienes pareja y hasta boda. Estudias para optar a trabajos mejores y te ascienden. Compras todas las casas que quieras, en tu ciudad o en otra, para vivir o alquilarlas, ropa y muebles que se ven, y coche o moto de marcas reales en su concesionario (un Audi A5, si te llega), vas al fútbol o a conciertos en sitios reales y cada semana tienes tres retos nuevos. Encadenas varias tareas en un plan, quedas con tus amigos y, en las largas como dormir o trabajar, puedes acelerar el tiempo. El tiempo corre como en los Sims.",
+      "description": "Un simulador de vida sobre el mapa real. Te haces tu personaje y eliges una calle de verdad, donde ya tienes un piso con hipoteca y unos ahorros pero ningún trabajo: lo primero es buscarlo en un sitio del barrio. Luego vives ahí: trabajas, sacas extras repartiendo o dando clases, pagas la casa y cuidas de tus necesidades. Conoces gente en bares y planes, haces amistades, tienes pareja y hasta boda. Estudias para optar a trabajos mejores y te ascienden. Compras todas las casas que quieras, en tu ciudad o en otra, para vivir o alquilarlas, ropa y muebles que se ven, y coche o moto de marcas reales en su concesionario (un Audi A5, si te llega), vas al fútbol o a conciertos en sitios reales y cada semana tienes tres retos nuevos. Encadenas varias tareas en un plan, quedas con tus amigos y, en las largas como dormir o trabajar, puedes acelerar el tiempo. Puedes irte a cualquier barrio, también de otra ciudad, y encontrar allí sus bares, parques y tiendas reales. El tiempo corre como en los Sims.",
       "stack": [
         "Next.js",
         "MapLibre",
@@ -445,7 +445,7 @@
           "alt": "Lifetown: nivel de vida, racha diaria y los retos de la semana"
         }
       ],
-      "lastSyncedCommit": "6cfb43d1ea46f01e6498340efae9b4dad0844974"
+      "lastSyncedCommit": "612f0d617862cce78e378bac1720dbab9f326c7e"
     }
   ],
   "ignored": [
