@@ -454,7 +454,7 @@
       "category": "App web (PWA)",
       "status": "en desarrollo",
       "hook": "La lista de la compra, en el orden en que recorres el súper.",
-      "description": "Ordena la lista según el recorrido de mi supermercado y me guía parada a parada. Busca entre los productos reales de la tienda, con foto, precio y ofertas que se actualizan cada noche. Al terminar guarda la compra: cuánto gasto al mes y en qué, una nota orientativa de lo sana que es la compra e ideas de recetas con lo que llevo.",
+      "description": "Una lista de la compra sencilla que, al llegar al súper, se convierte en una ruta por el plano de la tienda, parada a parada. Busca entre los productos reales, con foto, precio y ofertas que se actualizan cada noche. Con cuenta (Google o email) la lista se guarda en cualquier móvil; al terminar, gasto del mes, nota de salud e ideas de recetas.",
       "stack": [
         "Next.js",
         "TypeScript",
@@ -494,17 +494,17 @@
         {
           "file": "entrada",
           "device": "mobile",
-          "alt": "Pantalla de entrada con pegatinas de colores por zona, acceso con cuenta o como invitado y enlace a la demo"
+          "alt": "Pantalla de entrada con pegatinas de colores por zona, acceso con email y contraseña o como invitado"
         },
         {
           "file": "lista",
           "device": "mobile",
-          "alt": "Lista de la compra con fotos de los productos, ofertas, nota de salud y tarjetas de colores por zona del súper"
+          "alt": "Lista de la compra sencilla con fotos de los productos, precios aproximados y ofertas"
         },
         {
           "file": "compra",
           "device": "mobile",
-          "alt": "Modo compra con el plano del súper, la indicación de la parada y los productos por tachar"
+          "alt": "Modo compra con el plano de la tienda, la ruta por los pasillos y las paradas numeradas"
         },
         {
           "file": "caja",
@@ -517,7 +517,7 @@
           "alt": "Informe del mes con el total gastado y el reparto por categorías"
         }
       ],
-      "lastSyncedCommit": "6861e03aa28d4d1fdbe258c66f5b0476042799a8",
+      "lastSyncedCommit": "b5b20bf3129993f764b58f9cccdff2a9d2f05ed4",
       "url": "https://ahorramas-bercial.vercel.app",
       "urlLabel": "ahorramas-bercial.vercel.app"
     }
