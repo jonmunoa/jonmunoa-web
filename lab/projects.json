@@ -454,7 +454,7 @@
       "category": "App web (PWA)",
       "status": "en desarrollo",
       "hook": "La lista de la compra, en el orden en que recorres el súper.",
-      "description": "Ordena la lista según el recorrido de mi supermercado y me guía parada a parada, con un color por zona: por dónde girar, qué coger en cada una y qué se me ha olvidado antes de pasar por caja. Se puede usar como invitado o con cuenta, y tiene una demo para verla funcionar.",
+      "description": "Ordena la lista según el recorrido de mi supermercado y me guía parada a parada. Busca entre los productos reales de la tienda, con foto, precio y ofertas que se actualizan cada noche. Al terminar guarda la compra: cuánto gasto al mes y en qué, una nota orientativa de lo sana que es la compra e ideas de recetas con lo que llevo.",
       "stack": [
         "Next.js",
         "TypeScript",
@@ -483,6 +483,11 @@
           "file": "caja",
           "src": "C:/Users/JonMunoaGutierrez/source/repos/ruta-super/docs/capturas/3-caja.png",
           "device": "mobile"
+        },
+        {
+          "file": "gastos",
+          "src": "C:/Users/JonMunoaGutierrez/source/repos/ruta-super/docs/capturas/4-gastos.png",
+          "device": "mobile"
         }
       ],
       "screenshots": [
@@ -494,7 +499,7 @@
         {
           "file": "lista",
           "device": "mobile",
-          "alt": "Lista de la compra en tarjetas de colores, una por zona del súper, con el total estimado"
+          "alt": "Lista de la compra con fotos de los productos, ofertas, nota de salud y tarjetas de colores por zona del súper"
         },
         {
           "file": "compra",
@@ -504,10 +509,15 @@
         {
           "file": "caja",
           "device": "mobile",
-          "alt": "Pantalla previa a la caja con lo que falta por coger y el resumen"
+          "alt": "Ticket aproximado antes de pagar con la nota de salud de la compra"
+        },
+        {
+          "file": "gastos",
+          "device": "mobile",
+          "alt": "Informe del mes con el total gastado y el reparto por categorías"
         }
       ],
-      "lastSyncedCommit": "33833f554a5e9463ab674b1ea1c4e4b9f9cbe8bd"
+      "lastSyncedCommit": "6861e03aa28d4d1fdbe258c66f5b0476042799a8"
     }
   ],
   "ignored": [
