@@ -446,6 +446,58 @@
         }
       ],
       "lastSyncedCommit": "612f0d617862cce78e378bac1720dbab9f326c7e"
+    },
+    {
+      "id": "ruta-super",
+      "repo": "jonmunoa/ahorramas-bercial",
+      "name": "Ruta Súper",
+      "category": "App web (PWA)",
+      "status": "en desarrollo",
+      "hook": "La lista de la compra, en el orden en que recorres el súper.",
+      "description": "Ordena la lista según el recorrido de mi supermercado y me guía parada a parada: por dónde girar, qué coger en cada zona y qué se me ha olvidado antes de pasar por caja. Funciona sin cobertura dentro de la tienda.",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind",
+        "PWA"
+      ],
+      "started": "2026-12",
+      "updated": "2026-12-12",
+      "captures": [
+        {
+          "file": "lista",
+          "src": "C:/Users/JonMunoaGutierrez/source/repos/ruta-super/docs/capturas/1-lista.png",
+          "device": "mobile"
+        },
+        {
+          "file": "compra",
+          "src": "C:/Users/JonMunoaGutierrez/source/repos/ruta-super/docs/capturas/2-compra.png",
+          "device": "mobile"
+        },
+        {
+          "file": "caja",
+          "src": "C:/Users/JonMunoaGutierrez/source/repos/ruta-super/docs/capturas/3-caja.png",
+          "device": "mobile"
+        }
+      ],
+      "screenshots": [
+        {
+          "file": "lista",
+          "device": "mobile",
+          "alt": "Lista de la compra agrupada por zonas del súper con el total estimado"
+        },
+        {
+          "file": "compra",
+          "device": "mobile",
+          "alt": "Modo compra con el plano del súper, la indicación de la parada y los productos por tachar"
+        },
+        {
+          "file": "caja",
+          "device": "mobile",
+          "alt": "Pantalla previa a la caja con lo que falta por coger y el resumen"
+        }
+      ],
+      "lastSyncedCommit": "c2d32f3d85df6cb2cd67fdf5f858df7092cf3aae"
     }
   ],
   "ignored": [
