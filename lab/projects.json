@@ -393,14 +393,14 @@
       "category": "Juego web",
       "status": "en desarrollo",
       "hook": "Vive sin final en una ciudad de verdad.",
-      "description": "Un simulador de vida sobre el mapa real. Te haces tu personaje y eliges una calle de verdad, donde ya tienes un piso con hipoteca y unos ahorros pero ningún trabajo: lo primero es buscarlo en un sitio del barrio. Luego vives ahí: trabajas, sacas extras repartiendo o dando clases, pagas la casa y cuidas de tus necesidades. Conoces gente en bares y planes, haces amistades, tienes pareja y hasta boda. Estudias para optar a trabajos mejores y te ascienden. Compras todas las casas que quieras, en tu ciudad o en otra, para vivir o alquilarlas, ropa y muebles que se ven, y coche o moto de marcas reales en su concesionario (un Audi A5, si te llega), vas al fútbol o a conciertos en sitios reales y cada semana tienes tres retos nuevos. El tiempo corre como en los Sims, sin saltos.",
+      "description": "Un simulador de vida sobre el mapa real. Te haces tu personaje y eliges una calle de verdad, donde ya tienes un piso con hipoteca y unos ahorros pero ningún trabajo: lo primero es buscarlo en un sitio del barrio. Luego vives ahí: trabajas, sacas extras repartiendo o dando clases, pagas la casa y cuidas de tus necesidades. Conoces gente en bares y planes, haces amistades, tienes pareja y hasta boda. Estudias para optar a trabajos mejores y te ascienden. Compras todas las casas que quieras, en tu ciudad o en otra, para vivir o alquilarlas, ropa y muebles que se ven, y coche o moto de marcas reales en su concesionario (un Audi A5, si te llega), vas al fútbol o a conciertos en sitios reales y cada semana tienes tres retos nuevos. Encadenas varias tareas en un plan, quedas con tus amigos y, en las largas como dormir o trabajar, puedes acelerar el tiempo. El tiempo corre como en los Sims.",
       "stack": [
         "Next.js",
         "MapLibre",
         "OpenStreetMap"
       ],
       "started": "2026-12",
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "captures": [
         {
           "file": "juego",
@@ -427,7 +427,7 @@
         {
           "file": "juego",
           "device": "mobile",
-          "alt": "Lifetown: el personaje sobre el mapa, con el reloj, el dinero y su panel de necesidades"
+          "alt": "Lifetown: el personaje sobre el mapa, con el reloj, el dinero, sus necesidades y el menú abajo"
         },
         {
           "file": "sitio",
@@ -445,7 +445,7 @@
           "alt": "Lifetown: nivel de vida, racha diaria y los retos de la semana"
         }
       ],
-      "lastSyncedCommit": "4c618cb49981f2a2f358cdca7cf294b9df6f1059"
+      "lastSyncedCommit": "98549cc0c17937622e26b58ecaf09f020c758d4a"
     }
   ],
   "ignored": [
