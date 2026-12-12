@@ -385,6 +385,57 @@
       "lastSyncedCommit": "bed19278a10291b9ef33e061f45c86bb77d450e1",
       "url": "https://tren-navidad.vercel.app/",
       "urlLabel": "tren-navidad.vercel.app"
+    },
+    {
+      "id": "lifetown",
+      "repo": "jonmunoa/Lifetown",
+      "name": "Lifetown",
+      "category": "Juego web",
+      "status": "en desarrollo",
+      "hook": "Vive sin final en una ciudad de verdad.",
+      "description": "Un simulador de vida sobre el mapa real. Eliges ciudad, casa en una calle de verdad y trabajo en un sitio del barrio, y vives ahí: trabajas de lunes a viernes, cobras, pagas la casa y cuidas de tus necesidades. El tiempo corre como en los Sims, sin saltos, y la partida se guarda sola.",
+      "stack": [
+        "Next.js",
+        "MapLibre",
+        "OpenStreetMap"
+      ],
+      "started": "2026-12",
+      "updated": "2026-12-04",
+      "captures": [
+        {
+          "file": "juego",
+          "src": "C:/Users/JonMunoaGutierrez/source/repos/Lifetown/docs/capturas/android-390-03-juego.png",
+          "device": "mobile"
+        },
+        {
+          "file": "sitio",
+          "src": "C:/Users/JonMunoaGutierrez/source/repos/Lifetown/docs/capturas/android-390-04-sitio.png",
+          "device": "mobile"
+        },
+        {
+          "file": "casa",
+          "src": "C:/Users/JonMunoaGutierrez/source/repos/Lifetown/docs/capturas/android-390-01-casa.png",
+          "device": "mobile"
+        }
+      ],
+      "screenshots": [
+        {
+          "file": "juego",
+          "device": "mobile",
+          "alt": "Lifetown: el personaje en su casa sobre el mapa, con el reloj, el dinero y sus necesidades"
+        },
+        {
+          "file": "sitio",
+          "device": "mobile",
+          "alt": "Lifetown: ficha de un parque con la ruta a pie, el taxi y lo que puedes hacer allí"
+        },
+        {
+          "file": "casa",
+          "device": "mobile",
+          "alt": "Lifetown: elegir casa en una calle real, de una habitación compartida a un piso con salón"
+        }
+      ],
+      "lastSyncedCommit": "ff258d98a66e3bc7a639f3a80b8d639a8263d2e7"
     }
   ],
   "ignored": [
