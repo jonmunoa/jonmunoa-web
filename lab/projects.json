@@ -393,7 +393,7 @@
       "category": "Juego web",
       "status": "en desarrollo",
       "hook": "Vive sin final en una ciudad de verdad.",
-      "description": "Un simulador de vida sobre el mapa real. Te haces tu personaje, eliges ciudad, casa en una calle de verdad y trabajo en un sitio del barrio, y vives ahí: trabajas de lunes a viernes, cobras, pagas la casa y cuidas de tus necesidades. Tu forma de ser sube una habilidad, y si vuelves cada día subes de nivel y te llevas un regalo. El tiempo corre como en los Sims, sin saltos.",
+      "description": "Un simulador de vida sobre el mapa real. Te haces tu personaje, eliges ciudad, casa en una calle de verdad y trabajo en un sitio del barrio, y vives ahí: trabajas de lunes a viernes, cobras, pagas la casa y cuidas de tus necesidades. Puedes comprarte casa con hipoteca, moto o coche y algún capricho, ir al fútbol o a un concierto en sitios reales, y lidiar con resfriados, multas e imprevistos. Si vuelves cada día subes de nivel. El tiempo corre como en los Sims, sin saltos.",
       "stack": [
         "Next.js",
         "MapLibre",
@@ -435,7 +435,7 @@
           "alt": "Lifetown: elegir casa en una calle real, de una habitación compartida a un piso con salón"
         }
       ],
-      "lastSyncedCommit": "115cf3faa456ab759755bf93879a07a021a638b1"
+      "lastSyncedCommit": "f2088ab481e38adf29755388dc642613786c992b"
     }
   ],
   "ignored": [
