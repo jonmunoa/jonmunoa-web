@@ -517,7 +517,9 @@
           "alt": "Informe del mes con el total gastado y el reparto por categorías"
         }
       ],
-      "lastSyncedCommit": "6861e03aa28d4d1fdbe258c66f5b0476042799a8"
+      "lastSyncedCommit": "6861e03aa28d4d1fdbe258c66f5b0476042799a8",
+      "url": "https://ahorramas-bercial.vercel.app",
+      "urlLabel": "ahorramas-bercial.vercel.app"
     }
   ],
   "ignored": [
