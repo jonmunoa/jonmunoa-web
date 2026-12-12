@@ -393,7 +393,7 @@
       "category": "Juego web",
       "status": "en desarrollo",
       "hook": "Vive sin final en una ciudad de verdad.",
-      "description": "Un simulador de vida sobre el mapa real. Te haces tu personaje, eliges ciudad, casa en una calle de verdad y trabajo en un sitio del barrio, y vives ahí: trabajas, sacas extras repartiendo o dando clases, pagas la casa y cuidas de tus necesidades. Conoces gente en bares y planes, haces amistades, tienes pareja y hasta boda. Estudias para optar a trabajos mejores y te ascienden. Compras casa, ropa y muebles que se ven, y coche o moto de marcas reales en su concesionario (un Audi A5, si te llega), vas al fútbol o a conciertos en sitios reales y cada semana tienes tres retos nuevos. El tiempo corre como en los Sims, sin saltos.",
+      "description": "Un simulador de vida sobre el mapa real. Te haces tu personaje y eliges una calle de verdad, donde ya tienes un piso con hipoteca y unos ahorros pero ningún trabajo: lo primero es buscarlo en un sitio del barrio. Luego vives ahí: trabajas, sacas extras repartiendo o dando clases, pagas la casa y cuidas de tus necesidades. Conoces gente en bares y planes, haces amistades, tienes pareja y hasta boda. Estudias para optar a trabajos mejores y te ascienden. Compras casa, ropa y muebles que se ven, y coche o moto de marcas reales en su concesionario (un Audi A5, si te llega), vas al fútbol o a conciertos en sitios reales y cada semana tienes tres retos nuevos. El tiempo corre como en los Sims, sin saltos.",
       "stack": [
         "Next.js",
         "MapLibre",
@@ -445,7 +445,7 @@
           "alt": "Lifetown: nivel de vida, racha diaria y los retos de la semana"
         }
       ],
-      "lastSyncedCommit": "ca0ff1785208b02a1f4465aedb69901d2e190a24"
+      "lastSyncedCommit": "1a2f350bf9e06f44ddbfc1c868488c6888ac0e00"
     }
   ],
   "ignored": [
