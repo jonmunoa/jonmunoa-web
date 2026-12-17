@@ -454,7 +454,7 @@
       "category": "App web (PWA)",
       "status": "en desarrollo",
       "hook": "La lista de la compra, en el orden en que recorres el súper.",
-      "description": "Una lista de la compra sencilla que, al llegar al súper, se convierte en una ruta por el plano de la tienda, parada a parada. Busca entre los productos reales, con foto, precio y ofertas que se actualizan cada noche. Con cuenta (Google o email) la lista se guarda en cualquier móvil; al terminar, gasto del mes, nota de salud e ideas de recetas.",
+      "description": "Una lista de la compra sencilla que, al llegar al súper, se convierte en una ruta por el plano de la tienda, parada a parada. El plano se dibuja y se ajusta arrastrando. Busca entre los productos reales, con foto, precio y ofertas que se actualizan cada noche. Con cuenta la lista se guarda en cualquier móvil; al terminar, gasto del mes, nota de salud e ideas de recetas.",
       "stack": [
         "Next.js",
         "TypeScript",
@@ -462,7 +462,7 @@
         "PWA"
       ],
       "started": "2026-12",
-      "updated": "2026-12-12",
+      "updated": "2026-12-17",
       "captures": [
         {
           "file": "entrada",
@@ -504,7 +504,7 @@
         {
           "file": "compra",
           "device": "mobile",
-          "alt": "Modo compra con el plano de la tienda, la ruta por los pasillos y las paradas numeradas"
+          "alt": "Modo compra con el plano de la tienda, la ruta por los pasillos y la parada actual"
         },
         {
           "file": "caja",
@@ -517,7 +517,7 @@
           "alt": "Informe del mes con el total gastado y el reparto por categorías"
         }
       ],
-      "lastSyncedCommit": "b5b20bf3129993f764b58f9cccdff2a9d2f05ed4",
+      "lastSyncedCommit": "a0ed31c212c77f1d87ab2fc279dceaf7c873fc4b",
       "url": "https://ahorramas-bercial.vercel.app",
       "urlLabel": "ahorramas-bercial.vercel.app"
     }
