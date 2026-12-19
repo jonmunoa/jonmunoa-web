@@ -527,15 +527,15 @@
       "name": "Castellana Drag",
       "category": "Juego web",
       "status": "en desarrollo",
-      "hook": "Cuatro coches en parrilla, 1.200 metros por la Castellana.",
-      "description": "Una carrera de aceleración de noche por el paseo de la Castellana, con el Bernabéu al lado, contra tres pilotos de la máquina. Eliges coche entre un León Cupra R, un Golf R32, un Civic Type R y un Clio V6, todos con el mismo motor. Cambias de marcha en el punto justo, esquivas el tráfico y sacas el nitro en el momento que toca. Se juega en el navegador, con teclado o con el móvil, con banda sonora y clasificación diaria, semanal, mensual y global.",
+      "hook": "Cuatro coches en parrilla, 1.200 metros por la Castellana o por Colón.",
+      "description": "Una carrera de aceleración de noche por dos calles reales, el paseo de la Castellana de Madrid con el Bernabéu al lado y la calle de Colón con la de Xàtiva en Valencia, contra tres pilotos de la máquina. Eliges circuito y coche entre un León Cupra R, un Golf R32, un Civic Type R y un Clio V6, todos con el mismo motor. Cambias de marcha en el punto justo, esquivas el tráfico y sacas el nitro en el momento que toca. Se juega en el navegador, con teclado o con el móvil, con banda sonora y clasificación diaria, semanal, mensual y global en cada circuito.",
       "stack": [
         "Three.js",
         "WebGL",
         "WebAssembly"
       ],
       "started": "2026-12",
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "captures": [
         {
           "file": "leon-360",
@@ -545,6 +545,11 @@
         {
           "file": "parrilla",
           "src": "C:/Users/JonMunoaGutierrez/source/repos/castellana-drag/docs/capturas/parrilla.png",
+          "device": "desktop"
+        },
+        {
+          "file": "valencia",
+          "src": "C:/Users/JonMunoaGutierrez/source/repos/castellana-drag/docs/capturas/valencia.png",
           "device": "desktop"
         }
       ],
@@ -558,9 +563,14 @@
           "file": "parrilla",
           "device": "desktop",
           "alt": "Clio V6, León Cupra R, Civic Type R y Golf R32 en la parrilla de la Castellana, de noche y con público en las aceras"
+        },
+        {
+          "file": "valencia",
+          "device": "desktop",
+          "alt": "El León Cupra R en la calle de Colón de Valencia, de noche y con el arco de meta al fondo"
         }
       ],
-      "lastSyncedCommit": "0c105f2855910fd740333d46f8b065decad017e6"
+      "lastSyncedCommit": "33caeeeb6377a19e7f23e1fffd1eb99bc504d2bb"
     }
   ],
   "ignored": [
