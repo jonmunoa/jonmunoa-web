@@ -528,7 +528,7 @@
       "category": "Juego web",
       "status": "en desarrollo",
       "hook": "Cuatro León en parrilla, 1.200 metros por la Castellana.",
-      "description": "Una carrera de aceleración de noche por el paseo de la Castellana, con el Bernabéu al lado, contra tres pilotos de la máquina. Cambias de marcha en el punto justo, esquivas el tráfico y sacas el nitro en el momento que toca. Se juega en el navegador, con teclado o con el móvil, y lleva su propia banda sonora.",
+      "description": "Una carrera de aceleración de noche por el paseo de la Castellana, con el Bernabéu al lado, contra tres pilotos de la máquina, cada uno con su coche: un Golf R32, un Civic Type R y un Clio V6. Cambias de marcha en el punto justo, esquivas el tráfico y sacas el nitro en el momento que toca. Se juega en el navegador, con teclado o con el móvil, y lleva su propia banda sonora.",
       "stack": [
         "Three.js",
         "WebGL",
@@ -560,7 +560,7 @@
           "alt": "Cuatro León en la parrilla de salida de la Castellana, de noche"
         }
       ],
-      "lastSyncedCommit": "79a366cad760840c9fd53c993d67d7cc92aa2712"
+      "lastSyncedCommit": "54afdaa1c7845ba5c36d53634281e0cb16cd6018"
     }
   ],
   "ignored": [
