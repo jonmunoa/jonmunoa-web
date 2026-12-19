@@ -535,7 +535,7 @@
         "WebAssembly"
       ],
       "started": "2026-12",
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "captures": [
         {
           "file": "leon-360",
@@ -560,7 +560,7 @@
           "alt": "Cuatro León en la parrilla de salida de la Castellana, de noche"
         }
       ],
-      "lastSyncedCommit": "3628480c5cedc19fb8d3e19bd4f308d9e0639125"
+      "lastSyncedCommit": "ae325aff10de07830cc68e97979a86f8b26d9a47"
     }
   ],
   "ignored": [
