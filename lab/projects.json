@@ -527,8 +527,8 @@
       "name": "Castellana Drag",
       "category": "Juego web",
       "status": "en desarrollo",
-      "hook": "Cuatro León en parrilla, 1.200 metros por la Castellana.",
-      "description": "Una carrera de aceleración de noche por el paseo de la Castellana, con el Bernabéu al lado, contra tres pilotos de la máquina, cada uno con su coche: un Golf R32, un Civic Type R y un Clio V6. Cambias de marcha en el punto justo, esquivas el tráfico y sacas el nitro en el momento que toca. Se juega en el navegador, con teclado o con el móvil, y lleva su propia banda sonora.",
+      "hook": "Cuatro coches en parrilla, 1.200 metros por la Castellana.",
+      "description": "Una carrera de aceleración de noche por el paseo de la Castellana, con el Bernabéu al lado, contra tres pilotos de la máquina, cada uno con su coche: un Golf R32, un Civic Type R y un Clio V6. Cambias de marcha en el punto justo, esquivas el tráfico y sacas el nitro en el momento que toca. Se juega en el navegador, con teclado o con el móvil, con banda sonora y clasificación diaria, semanal, mensual y global.",
       "stack": [
         "Three.js",
         "WebGL",
@@ -557,10 +557,10 @@
         {
           "file": "parrilla",
           "device": "desktop",
-          "alt": "Cuatro León en la parrilla de salida de la Castellana, de noche"
+          "alt": "Clio V6, León Cupra R, Civic Type R y Golf R32 en la parrilla de la Castellana, de noche"
         }
       ],
-      "lastSyncedCommit": "a73890cc1cd87e8e8b14d45ab11202b94858d3d6"
+      "lastSyncedCommit": "c4d03edfefabab948acab12875e655a75f48d305"
     }
   ],
   "ignored": [
