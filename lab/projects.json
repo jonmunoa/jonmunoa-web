@@ -528,7 +528,7 @@
       "category": "Juego web",
       "status": "en desarrollo",
       "hook": "Cuatro coches en parrilla, 1.200 metros por la Castellana o por Colón.",
-      "description": "Una carrera de aceleración de noche por dos calles reales, el paseo de la Castellana de Madrid con el Bernabéu al lado y la calle de Colón con la de Xàtiva en Valencia, contra tres pilotos de la máquina. Eliges circuito y coche entre un León Cupra R, un Golf R32, un Civic Type R y un Clio V6, todos con el mismo motor. Cambias de marcha en el punto justo, esquivas el tráfico y sacas el nitro en el momento que toca. Se juega en el navegador, con teclado o con el móvil, con banda sonora y clasificación diaria, semanal, mensual y global en cada circuito.",
+      "description": "Una carrera de aceleración de noche por dos calles reales, el paseo de la Castellana de Madrid con el Bernabéu al lado y la calle de Colón con la de Xàtiva en Valencia, con su Plaza de Toros y la Estació del Nord dibujadas a partir del edificio real, contra tres pilotos de la máquina. Eliges circuito y coche entre un León Cupra R, un Golf R32, un Civic Type R y un Clio V6, todos con el mismo motor. Cambias de marcha en el punto justo, esquivas el tráfico y sacas el nitro en el momento que toca. Se juega en el navegador, con teclado o con el móvil, con banda sonora y clasificación diaria, semanal, mensual y global en cada circuito.",
       "stack": [
         "Three.js",
         "WebGL",
@@ -567,10 +567,10 @@
         {
           "file": "valencia",
           "device": "desktop",
-          "alt": "El León Cupra R en la calle de Colón de Valencia, de noche y con el arco de meta al fondo"
+          "alt": "El León Cupra R en la calle de Colón de Valencia, de noche, con la Plaza de Toros a la izquierda"
         }
       ],
-      "lastSyncedCommit": "33caeeeb6377a19e7f23e1fffd1eb99bc504d2bb"
+      "lastSyncedCommit": "61cc5d09634bf111365ba5932dee21962b1bb97b"
     }
   ],
   "ignored": [
