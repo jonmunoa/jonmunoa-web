@@ -527,8 +527,8 @@
       "name": "Castellana Drag",
       "category": "Juego web",
       "status": "en desarrollo",
-      "hook": "Cuatro coches en parrilla, 1.200 metros por la Castellana o por Colón.",
-      "description": "Una carrera de aceleración por dos calles reales, el paseo de la Castellana de Madrid, de noche y con el Bernabéu al lado, y la calle de Colón con la de Xàtiva en Valencia, a pleno día, con su Plaza de Toros y la Estació del Nord dibujadas a partir del edificio real, contra tres pilotos de la máquina. Eliges circuito y coche entre un León Cupra R, un Golf R32, un Civic Type R y un Clio V6, igualados en el modo Pro o cada uno con su preparación, cada motor con su propio sonido, y en el taller los preparas con pintura, vinilos y llantas. Cambias de marcha en el punto justo, esquivas el tráfico y sacas el nitro en el momento que toca. Se juega en el navegador, con teclado o con el móvil, con banda sonora y clasificación diaria, semanal, mensual y global en cada circuito. El circuito se elige en un mapa de España.",
+      "hook": "Cuatro coches en parrilla, 1.200 metros por la Castellana, por Colón o por La Concha.",
+      "description": "Una carrera de aceleración por tres calles reales, el paseo de la Castellana de Madrid, de noche y con el Bernabéu al lado, la calle de Colón con la de Xàtiva en Valencia, a pleno día, con su Plaza de Toros y la Estació del Nord dibujadas a partir del edificio real, y el paseo de La Concha en Donostia, con la bahía a un lado y la meta pasado el túnel de Miramar, contra tres pilotos de la máquina. Eliges circuito y coche entre un León Cupra R, un Golf R32, un Civic Type R y un Clio V6, igualados en el modo Pro o cada uno con su preparación, cada motor con su propio sonido, y en el taller los preparas con pintura, vinilos y llantas. Cambias de marcha en el punto justo, esquivas el tráfico y sacas el nitro en el momento que toca. Se juega en el navegador, con teclado o con el móvil, con banda sonora y clasificación diaria, semanal, mensual y global en cada circuito. El circuito se elige en un mapa de España.",
       "stack": [
         "Three.js",
         "WebGL",
@@ -553,8 +553,13 @@
           "device": "desktop"
         },
         {
+          "file": "donostia",
+          "src": "C:/Users/JonMunoaGutierrez/source/repos/castellana-drag/docs/capturas/mejoras/donostia-miramar.png",
+          "device": "desktop"
+        },
+        {
           "file": "mapa",
-          "src": "C:/Users/JonMunoaGutierrez/source/repos/castellana-drag/docs/capturas/mejoras/mapa-espana.png",
+          "src": "C:/Users/JonMunoaGutierrez/source/repos/castellana-drag/docs/capturas/mejoras/mapa-espana-3.png",
           "device": "desktop"
         }
       ],
@@ -575,12 +580,17 @@
           "alt": "El León Cupra R en la calle de Colón de Valencia, a pleno día, con público en las aceras"
         },
         {
+          "file": "donostia",
+          "device": "desktop",
+          "alt": "El León Cupra R llegando al túnel de Miramar por el paseo de La Concha, de día y con la bahía a la derecha"
+        },
+        {
           "file": "mapa",
           "device": "desktop",
           "alt": "Mapa nocturno de España para elegir circuito"
         }
       ],
-      "lastSyncedCommit": "a34a4b315d915d031b9b47ccb08493accb3e73de"
+      "lastSyncedCommit": "584940395370510a652c8e3e8839ad5a96cc83ab"
     }
   ],
   "ignored": [
