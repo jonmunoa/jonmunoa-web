@@ -535,7 +535,7 @@
         "WebAssembly"
       ],
       "started": "2026-12",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "captures": [
         {
           "file": "leon-360",
@@ -567,10 +567,10 @@
         {
           "file": "valencia",
           "device": "desktop",
-          "alt": "El León Cupra R en la calle de Colón de Valencia, de noche, con la Plaza de Toros a la izquierda"
+          "alt": "El León Cupra R en la calle de Colón de Valencia, a pleno día, con público en las aceras"
         }
       ],
-      "lastSyncedCommit": "93221ad9cc6e6bd8e13c831019c753647a85437f"
+      "lastSyncedCommit": "566f2f35759f20027df958e2fa7b7b5214d241ee"
     }
   ],
   "ignored": [
