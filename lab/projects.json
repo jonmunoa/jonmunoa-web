@@ -528,7 +528,7 @@
       "category": "Juego web",
       "status": "en desarrollo",
       "hook": "Cuatro coches en parrilla, 1.200 metros por la Castellana o por Colón.",
-      "description": "Una carrera de aceleración por dos calles reales, el paseo de la Castellana de Madrid, de noche y con el Bernabéu al lado, y la calle de Colón con la de Xàtiva en Valencia, a pleno día, con su Plaza de Toros y la Estació del Nord dibujadas a partir del edificio real, contra tres pilotos de la máquina. Eliges circuito y coche entre un León Cupra R, un Golf R32, un Civic Type R y un Clio V6, igualados en el modo Pro o cada uno con su preparación, y en el taller los preparas con pintura, vinilos y llantas. Cambias de marcha en el punto justo, esquivas el tráfico y sacas el nitro en el momento que toca. Se juega en el navegador, con teclado o con el móvil, con banda sonora y clasificación diaria, semanal, mensual y global en cada circuito.",
+      "description": "Una carrera de aceleración por dos calles reales, el paseo de la Castellana de Madrid, de noche y con el Bernabéu al lado, y la calle de Colón con la de Xàtiva en Valencia, a pleno día, con su Plaza de Toros y la Estació del Nord dibujadas a partir del edificio real, contra tres pilotos de la máquina. Eliges circuito y coche entre un León Cupra R, un Golf R32, un Civic Type R y un Clio V6, igualados en el modo Pro o cada uno con su preparación, cada motor con su propio sonido, y en el taller los preparas con pintura, vinilos y llantas. Cambias de marcha en el punto justo, esquivas el tráfico y sacas el nitro en el momento que toca. Se juega en el navegador, con teclado o con el móvil, con banda sonora y clasificación diaria, semanal, mensual y global en cada circuito.",
       "stack": [
         "Three.js",
         "WebGL",
@@ -570,7 +570,7 @@
           "alt": "El León Cupra R en la calle de Colón de Valencia, a pleno día, con público en las aceras"
         }
       ],
-      "lastSyncedCommit": "6086418fef0f56d66dee77c4afe4928c0c8e5b6a"
+      "lastSyncedCommit": "c6aa78c3e77682099e802fd91f36fe4fb1381f25"
     }
   ],
   "ignored": [
