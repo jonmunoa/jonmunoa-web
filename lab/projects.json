@@ -528,14 +528,14 @@
       "category": "Juego web",
       "status": "en desarrollo",
       "hook": "Cuatro coches en parrilla, 1.200 metros por la Castellana, por Colón o por La Concha.",
-      "description": "Una carrera de aceleración por tres calles reales, el paseo de la Castellana de Madrid, de noche y con el Bernabéu al lado, la calle de Colón con la de Xàtiva en Valencia, a pleno día, con su Plaza de Toros y la Estació del Nord dibujadas a partir del edificio real, y el paseo de La Concha en Donostia, con la bahía a un lado y la meta pasado el túnel de Miramar, contra tres pilotos de la máquina. Eliges circuito y coche entre un León Cupra R, un Golf R32, un Civic Type R y un Clio V6, igualados en el modo Pro o cada uno con su preparación, cada motor con su propio sonido, y en el taller los preparas con pintura, vinilos y llantas. Cambias de marcha en el punto justo, esquivas el tráfico y sacas el nitro en el momento que toca. Se juega en el navegador, con teclado o con el móvil, con banda sonora y clasificación diaria, semanal, mensual y global en cada circuito. El circuito se elige en un mapa de España.",
+      "description": "Una carrera de aceleración por tres calles reales, el paseo de la Castellana de Madrid, de noche y con el Bernabéu al lado, la calle de Colón con la de Xàtiva en Valencia, a pleno día, con su Plaza de Toros y la Estació del Nord dibujadas a partir del edificio real, y el paseo de La Concha en Donostia, con la bahía a un lado y la meta pasado el túnel de Miramar, contra tres pilotos de la máquina. Eliges circuito y coche entre un León Cupra R, un Golf R32, un Civic Type R y un Clio V6, igualados en el modo Pro o cada uno con su preparación, cada motor con su propio sonido, y en el taller los preparas con pintura, vinilos y llantas. Cambias de marcha en el punto justo, esquivas el tráfico y sacas el nitro en el momento que toca. Se juega en el navegador, con teclado o con el móvil, con banda sonora y clasificación diaria, semanal, mensual y global en cada circuito. El circuito se elige en un mapa de España. También hay una bajada nocturna del Tibidabo para derrapar con dos pedales.",
       "stack": [
         "Three.js",
         "WebGL",
         "WebAssembly"
       ],
       "started": "2026-12",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "captures": [
         {
           "file": "leon-360",
@@ -544,17 +544,22 @@
         },
         {
           "file": "parrilla",
-          "src": "C:/Users/JonMunoaGutierrez/source/repos/castellana-drag/docs/capturas/parrilla.png",
+          "src": "C:/Users/JonMunoaGutierrez/source/repos/castellana-drag/docs/capturas/mejoras/parrilla-hdr.png",
           "device": "desktop"
         },
         {
           "file": "valencia",
-          "src": "C:/Users/JonMunoaGutierrez/source/repos/castellana-drag/docs/capturas/mejoras/valencia-dia-salida.png",
+          "src": "C:/Users/JonMunoaGutierrez/source/repos/castellana-drag/docs/capturas/mejoras/valencia-hdr.png",
           "device": "desktop"
         },
         {
           "file": "donostia",
-          "src": "C:/Users/JonMunoaGutierrez/source/repos/castellana-drag/docs/capturas/mejoras/donostia-fachadas.png",
+          "src": "C:/Users/JonMunoaGutierrez/source/repos/castellana-drag/docs/capturas/mejoras/donostia-hdr.png",
+          "device": "desktop"
+        },
+        {
+          "file": "tibidabo",
+          "src": "C:/Users/JonMunoaGutierrez/source/repos/castellana-drag/docs/capturas/mejoras/tibidabo-drift.png",
           "device": "desktop"
         },
         {
@@ -582,7 +587,12 @@
         {
           "file": "donostia",
           "device": "desktop",
-          "alt": "El León Cupra R llegando al túnel de Miramar por el paseo de La Concha, de día y con la bahía a la derecha"
+          "alt": "El León Cupra R por el paseo de La Concha, de día y con la bahía a la derecha"
+        },
+        {
+          "file": "tibidabo",
+          "device": "desktop",
+          "alt": "El León Cupra R en la salida de Tibidabo Drift, de noche, con la noria y el templo al fondo"
         },
         {
           "file": "mapa",
@@ -590,7 +600,7 @@
           "alt": "Mapa nocturno de España para elegir circuito"
         }
       ],
-      "lastSyncedCommit": "4e85eadf04c084856f60855f30f0a1ded6a576e1"
+      "lastSyncedCommit": "f133783dae945e2d03bbb66bb2086a13b780334b"
     }
   ],
   "ignored": [
